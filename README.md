@@ -2,7 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-This repository is my public catalog of high-quality tools, workflows, and reusable agent skills.
+This repository is my personal skill library: reusable agent skills I run myself, plus a small catalog of tools and capabilities worth knowing about.
+
+**Scope.** Everything under `skills/` is built for my own agent workflows — it is not a product for other people to adopt. The productized version of one of these pipelines, configurable for any AI product, lives at [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills).
 
 The goal is not to collect every interesting link. Each entry should explain why the tool or solution is useful, where it fits, what boundary or risk matters, and whether I have actually used or verified it.
 

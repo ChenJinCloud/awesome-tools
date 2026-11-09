@@ -2,7 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-这是我的公开工具目录，收录经过筛选的高质量工具、工作流和可复用的 Agent Skills。
+这是我的个人技能库：我自己实际在用的可复用 Agent Skills，外加少量值得知道的工具与能力目录。
+
+**范围。** `skills/` 下的内容都是为我自己的 Agent 工作流服务的，不是给别人直接采用的产品。其中一条管线产品化之后、任何人都能配置使用的版本在 [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)。
 
 这个仓库的目标不是收集所有看起来有趣的链接。每个条目都应该说明工具或方案为什么有用、适合放在什么位置、需要注意哪些边界或风险，以及我是否实际使用或验证过它。
 
