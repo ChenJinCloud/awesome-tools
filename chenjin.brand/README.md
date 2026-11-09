@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-Chen Jin's personal brand design skills. This collection lives inside `ChenJinCloud/awesome-tools`; add future personal IP design skills under `chenjin.brand/skills/`.
+Jin Chen's personal brand design skills. This collection lives inside `ChenJinCloud/awesome-tools`; add future personal IP design skills under `chenjin.brand/skills/`.
 
 ## Skills
 

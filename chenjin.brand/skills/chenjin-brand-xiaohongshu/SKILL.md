@@ -1,6 +1,6 @@
 ---
 name: chenjin-brand-xiaohongshu
-description: Design or revise Chen Jin's original Xiaohongshu 3:4 portrait brand cards with HTML/CSS, preserving editable sources and exporting PNG. Use for personal introductions, viewpoints, tutorials, and project reflections that need layout design. Native X-post capture belongs to the screenshot workflow.
+description: Design or revise Jin Chen's original Xiaohongshu 3:4 portrait brand cards with HTML/CSS, preserving editable sources and exporting PNG. Use for personal introductions, viewpoints, tutorials, and project reflections that need layout design. Native X-post capture belongs to the screenshot workflow.
 metadata:
   version: "0.1.0"
   updated: "2026-10-15"
@@ -8,7 +8,7 @@ metadata:
 
 # Chenjin Brand Cards
 
-Produce readable 3:4 portrait cards in Chen Jin's established visual style. Default to a 1080 × 1440 CSS-pixel canvas. Export PNG and keep editable HTML/CSS plus structured content. Use the user's latest directions over this baseline.
+Produce readable 3:4 portrait cards in Jin Chen's established visual style. Default to a 1080 × 1440 CSS-pixel canvas. Export PNG and keep editable HTML/CSS plus structured content. Use the user's latest directions over this baseline.
 
 Read [the visual baseline](references/visual-system.md) before designing. Read [the schema](references/input-schema.md) when using the bundled renderer.
 
