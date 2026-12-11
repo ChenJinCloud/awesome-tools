@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-11",
+  "repository": "ChenJinCloud/awesome-tools",
+  "conventions": {
+    "skills_dir": "skills",
+    "scripts_dir": "scripts",
+    "curated_dir": "curated",
+    "default_language_policy": "single-language-ok",
+    "third_party_source_policy": "link-and-install-command-only"
+  },
+  "entries": [
+    {
+      "name": "universal-methodology",
+      "kind": "router",
+      "category": "decision-and-governance",
+      "path": "skills/universal-methodology/SKILL.md",
+      "depends_on": [],
+      "summary": "Clarify ambiguous, high-stakes, or reusable matters before execution (80-point universal methodology v1.2)."
+    },
+    {
+      "name": "agent-os-global",
+      "kind": "atomic",
+      "category": "agent-ops",
+      "path": "skills/agent-os-global/SKILL.md",
+      "depends_on": [],
+      "summary": "Apply local Agent OS governance protocol to non-trivial agent work."
+    },
+    {
+      "name": "agent-os-operation",
+      "kind": "atomic",
+      "category": "agent-ops",
+      "path": "skills/agent-os-operation/SKILL.md",
+      "depends_on": ["agent-os-global"],
+      "summary": "Modify or audit an Agent OS governance project."
+    },
+    {
+      "name": "codex-closeout-archive",
+      "kind": "atomic",
+      "category": "agent-ops",
+      "path": "skills/codex-closeout-archive/SKILL.md",
+      "depends_on": [],
+      "summary": "Close and archive a Codex conversation as a concise traceable process asset."
+    },
+    {
+      "name": "daily-log",
+      "kind": "atomic",
+      "category": "personal-ops",
+      "path": "skills/daily-log/SKILL.md",
+      "depends_on": [],
+      "summary": "Create or update daily logs, plans-vs-actuals, and basic maintenance records."
+    },
+    {
+      "name": "open-methodology-md",
+      "kind": "atomic",
+      "category": "personal-ops",
+      "path": "skills/open-methodology-md/SKILL.md",
+      "depends_on": [],
+      "summary": "Find and open the latest methodology Markdown document in a local reader."
+    },
+    {
+      "name": "jike-painpoint-content",
+      "kind": "atomic",
+      "category": "writing-and-publishing",
+      "path": "skills/jike-painpoint-content/SKILL.md",
+      "depends_on": [],
+      "summary": "Turn a solved pain point into a concise, evidence-bounded, platform-neutral methodology draft."
+    },
+    {
+      "name": "wechat-public-account-format",
+      "kind": "atomic",
+      "category": "writing-and-publishing",
+      "path": "skills/wechat-public-account-format/SKILL.md",
+      "depends_on": [],
+      "summary": "Convert local Markdown to inline-CSS HTML for the WeChat Official Account editor."
+    },
+    {
+      "name": "x-post-3x4-capture",
+      "kind": "atomic",
+      "category": "visual-and-brand",
+      "path": "skills/x-post-3x4-capture/SKILL.md",
+      "depends_on": [],
+      "summary": "Capture native X posts as compact 3:4 portrait PNGs for Xiaohongshu."
+    },
+    {
+      "name": "chenjin-brand-xiaohongshu",
+      "kind": "atomic",
+      "category": "visual-and-brand",
+      "path": "skills/chenjin-brand-xiaohongshu/SKILL.md",
+      "depends_on": [],
+      "summary": "Design original 3:4 portrait Xiaohongshu brand cards with editable HTML/CSS and PNG export."
+    },
+    {
+      "name": "calm-mint-pencil-cover",
+      "kind": "atomic",
+      "category": "visual-and-brand",
+      "path": "skills/calm-mint-pencil-cover/SKILL.md",
+      "depends_on": [],
+      "summary": "Generate a consistent calm mint-green colored-pencil article cover style."
+    },
+    {
+      "name": "creator-pricing",
+      "kind": "atomic",
+      "category": "growth-and-business",
+      "path": "skills/creator-pricing/SKILL.md",
+      "depends_on": [],
+      "summary": "Evaluate YouTube creator sponsorship pricing, negotiation posture, and renewal fit."
+    }
+  ]
+}

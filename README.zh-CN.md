@@ -2,100 +2,77 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-这是我的个人技能库：我自己实际在用的可复用 Agent Skills，外加少量值得知道的工具与能力目录。
+陈今的公开工具箱：我自己写的通用 Agent Skills 和随手小脚本，外加我实际在工作流里验证过、值得推荐的第三方 Skill 和工具。
 
-**范围。** `skills/` 下的内容都是为我自己的 Agent 工作流服务的，不是给别人直接采用的产品。其中一条管线产品化之后、任何人都能配置使用的版本在 [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)。
-
-这个仓库的目标不是收集所有看起来有趣的链接。每个条目都应该说明工具或方案为什么有用、适合放在什么位置、需要注意哪些边界或风险，以及我是否实际使用或验证过它。
-
-## 语言
-
-所有面向用户的内容均提供英文和简体中文版本，包括 Markdown 文档、Skill 界面文案和 CLI 提示语。英文 Markdown 文件使用标准文件名，中文版本使用 `.zh-CN.md` 后缀。代码标识符、配置键和命令保持标准形式，以确保集成继续正常工作。
-
-## 原则
-
-- 优先收录经过实际检验的工作流，而不是泛泛推荐。
-- 区分适合公开复用的内容、私有实现和个人记录。
-- 不在此仓库中保存私有数据、凭证、账号标识、原始导出、日志或本机绝对路径。
-- 提供足够的上下文，让未来的 Agent 或执行者能够安全理解相关用例。
-- 明确标记脆弱、合规敏感或依赖特定版本的内容。
+- **自研工具（`skills/` 与 `scripts/`）**：源码直接放在本仓作为唯一公开权威源。
+- **严选第三方（`curated/`）**：别人写的好用 Skill、工具与能力说明。只放链接、安装命令和实测边界，**绝不复制第三方源码**。
+- **独立开源产品套装**：面向外部用户完整打包的多 Skill 系统单独维护（例如 [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)）。
 
 ## 目录结构
 
 ```text
-.github/
-  workflows/
-catalog/
-  macos-wechat-export-capability.md
-  personal-system-skills.md
-chenjin.brand/
-  skills/
-    chenjin-brand-xiaohongshu/
-docs/
-  repository-consolidation/
-  superpowers/
-    plans/
-    specs/
-skills/
-  agent-os-global/
-  agent-os-operation/
-  calm-mint-pencil-cover/
-  codex-closeout-archive/
-  creator-pricing/
-  daily-log/
-  open-methodology-md/
-  jike-painpoint-content/
-  universal-methodology/
-  wechat-public-account-format/
-  x-post-3x4-capture/
+awesome-tools/
+├── manifest.json          # 机器可读索引（标注 atomic / router 及依赖关系）
+├── skills/                # 自研公开 Skill（扁平结构，兼容 npx skills add）
+├── scripts/               # 自研随手小脚本
+├── curated/
+│   ├── skills.md          # 严选第三方 Skills（原仓链接 + 安装命令 + 实测用法）
+│   ├── tools.md           # 严选第三方工具 / CLI
+│   └── notes/             # 值得单写的能力说明与深度笔记
+└── docs/                  # 仓库整合记录与历史设计文档
 ```
 
-## 当前条目
+## 1. 端到端工作流（总路由 / Routers）
 
-| 条目 | 类型 | 状态 |
+把多个原子能力或判断门禁串成一条可执行路径的总路由 Skill：
+
+| 总路由 Skill | 解决什么问题 | 依赖原子 |
 | --- | --- | --- |
-| [个人系统 Skills](catalog/personal-system-skills.zh-CN.md)（[English](catalog/personal-system-skills.md)） | Agent Skill 合集 | 已加入经过脱敏、适合公开的 Skill 集合 |
-| [chenjin.brand](chenjin.brand/README.zh-CN.md)（[English](chenjin.brand/README.md)） | 个人品牌设计 Skill 集合 | 首个小红书 3:4 竖图 Skill |
-| [jike-painpoint-content](skills/jike-painpoint-content/SKILL.zh-CN.md)（[English](skills/jike-painpoint-content/SKILL.md)） | Agent Skill | 将已解决的痛点整理成有证据边界的方法论草稿 |
-| [私有微信归档能力与导出后用例](catalog/macos-wechat-export-capability.zh-CN.md)（[English](catalog/macos-wechat-export-capability.md)） | 私有本地能力 | 只公开能力和实际导出后用例；实现保持私有 |
+| [universal-methodology](skills/universal-methodology/SKILL.zh-CN.md) | 把模糊、高风险或可复用的事项推进到可执行与收口（80 分通用方法论 v1.2） | — |
 
-## Skills
+> 已产品化的多 Skill 分发套装独立维护在：[ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)。
 
-`skills/` 和 `chenjin.brand/skills/` 是这些 Skill 包的公开权威源。除非某个 Skill 具有无法在本仓库中支持的独立发布生命周期，否则不应再维护第二个独立仓库。
+## 2. 自研工具（Skills & Scripts）
 
-- [agent-os-global](skills/agent-os-global/SKILL.zh-CN.md)：把本地 Agent OS 治理规则应用到非简单任务。
-- [agent-os-operation](skills/agent-os-operation/SKILL.zh-CN.md)：运行或审查 Agent OS 治理项目。
-- [calm-mint-pencil-cover](skills/calm-mint-pencil-cover/SKILL.zh-CN.md)：生成稳定的薄荷绿色铅笔风文章封面。
-- [codex-closeout-archive](skills/codex-closeout-archive/SKILL.zh-CN.md)：把 Agent 对话保存成精简、可追溯的过程资产。
-- [creator-pricing](skills/creator-pricing/SKILL.zh-CN.md)：评估创作者赞助报价和谈判方案。
-- [daily-log](skills/daily-log/SKILL.zh-CN.md)：创建或更新每日日志及基础维护记录。
-- [open-methodology-md](skills/open-methodology-md/SKILL.zh-CN.md)：在本地阅读器中打开最新的方法论 Markdown 文档。
-- [jike-painpoint-content](skills/jike-painpoint-content/SKILL.zh-CN.md)：将已解决的痛点整理成有证据边界、适用于多个平台的方法论草稿。
-- [universal-methodology](skills/universal-methodology/SKILL.zh-CN.md)：在执行前厘清模糊、高风险或具有复用价值的事项。
-- [wechat-public-account-format](skills/wechat-public-account-format/README.zh-CN.md)：将 Markdown 转为适合公众号编辑器的内联样式 HTML。
+所有 Skill 统一扁平放在 `skills/<skill-name>/SKILL.md`，可直接按名安装或软链进 `~/.agents/skills/`、`~/.codex/skills/`。
+
+### 写作与发布
+- [jike-painpoint-content](skills/jike-painpoint-content/SKILL.zh-CN.md)：将已解决的痛点整理成有证据边界、跨平台的方法论草稿。
+- [wechat-public-account-format](skills/wechat-public-account-format/README.zh-CN.md)：将本地 Markdown 转为公众号内联样式 HTML。
+
+### 视觉与个人品牌
+- [chenjin-brand-xiaohongshu](skills/chenjin-brand-xiaohongshu/SKILL.zh-CN.md)：用 HTML/CSS 制作小红书 3:4 品牌竖图并导出 PNG（[说明](skills/chenjin-brand-xiaohongshu/README.zh-CN.md)）。
 - [x-post-3x4-capture](skills/x-post-3x4-capture/SKILL.zh-CN.md)：将 X 原帖截成适合小红书的紧凑 3:4 竖版 PNG。
-- [chenjin-brand-xiaohongshu](chenjin.brand/skills/chenjin-brand-xiaohongshu/SKILL.zh-CN.md)：用代码设计原创小红书品牌竖图，保留可编辑 HTML/CSS 并导出 PNG。
+- [calm-mint-pencil-cover](skills/calm-mint-pencil-cover/SKILL.zh-CN.md)：生成稳定的薄荷绿色铅笔风文章封面。
 
-## 条目模板
+### Agent 协作与个人系统
+- [agent-os-global](skills/agent-os-global/SKILL.zh-CN.md)：将本地 Agent OS 治理规则应用到非简单任务。
+- [agent-os-operation](skills/agent-os-operation/SKILL.zh-CN.md)：运行或审查 Agent OS 治理项目。
+- [codex-closeout-archive](skills/codex-closeout-archive/SKILL.zh-CN.md)：把 Agent 对话收口成精简、可追溯的过程资产。
+- [daily-log](skills/daily-log/SKILL.zh-CN.md)：创建或更新每日日志与基础维护记录。
+- [open-methodology-md](skills/open-methodology-md/SKILL.zh-CN.md)：在本地阅读器中打开最新的方法论 Markdown 文档。
 
-新增工具、工作流或能力说明时使用以下结构：
+### 增长与商业
+- [creator-pricing](skills/creator-pricing/SKILL.zh-CN.md)：评估 YouTube 创作者赞助报价与谈判方案。
 
-```markdown
-# 名称
+### 随手小脚本
+- 独立小脚本统一见 [scripts/README.md](scripts/README.md)。
 
-## 它是什么
-## 为什么有用
-## 最适合的使用场景
-## 来源与项目链接
-## 边界与风险
-## 我的使用状态
-## 使用前需要重新检查的事项
-```
+## 3. 严选第三方 Skills 与工具
 
-## 公开边界
+- [严选第三方 Skills](curated/skills.md)：原仓库链接、安装命令与实测边界。
+- [严选第三方工具](curated/tools.md)：日常高频使用的软件、CLI 与提效工具。
+- 深度说明笔记（`curated/notes/`）：
+  - [个人系统 Skills 总览](curated/notes/personal-system-skills.zh-CN.md)
+  - [私有微信归档能力与导出后用例](curated/notes/macos-wechat-export-capability.zh-CN.md)（仅公开能力与边界，实现保持私有）
 
-本仓库只保存适合公开复用的内容。私有实现、个人源数据、凭证、本机路径、原始导出和私有验证证据应保留在各自的私有系统中。
+## 维护原则
+
+- **公开边界**：绝不放入私有数据、凭证、账号 ID、原始导出或本机绝对路径。
+- **默认单语**：新增 Skill、脚本和推荐条目直接写中文或英文即可，不再强制维护双语副本。
+- **不拷第三方源码**：他人作品统一进 `curated/`，只保留链接、安装方式和实测笔记。
+- **唯一权威源**：私有或项目总路由按名称单向引用本仓原子 Skill，不重复拷贝源码。
 
 ## 许可证
 
-MIT。参见具有法律效力的[英文许可证](LICENSE)和[非官方中文译本](LICENSE.zh-CN.md)。
+本仓自研内容采用 MIT 许可证，见 [LICENSE](LICENSE)（[中文参考](LICENSE.zh-CN.md)）。外链第三方项目保留其各自许可证。

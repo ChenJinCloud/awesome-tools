@@ -2,100 +2,77 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-This repository is my personal skill library: reusable agent skills I run myself, plus a small catalog of tools and capabilities worth knowing about.
+Jin Chen's public toolbox: my own reusable Agent Skills and utility scripts, plus curated third-party Skills and tools I actually use in production workflows.
 
-**Scope.** Everything under `skills/` is built for my own agent workflows — it is not a product for other people to adopt. The productized version of one of these pipelines, configurable for any AI product, lives at [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills).
-
-The goal is not to collect every interesting link. Each entry should explain why the tool or solution is useful, where it fits, what boundary or risk matters, and whether I have actually used or verified it.
-
-## Languages
-
-All human-facing content is available in English and Simplified Chinese, including Markdown documents, skill interface labels, and CLI messages. English Markdown files use the canonical filename; their Chinese companions use the `.zh-CN.md` suffix. Code identifiers, configuration keys, and commands remain canonical so integrations continue to work.
-
-## Principles
-
-- Prefer field-tested workflows over generic recommendations.
-- Separate public reusable material from private implementations and personal records.
-- Keep private data, credentials, account identifiers, raw exports, logs, and local machine paths out of this repository.
-- Add enough context for a future agent or operator to understand the use case safely.
-- Mark fragile, compliance-sensitive, or version-sensitive material explicitly.
+- **My tools (`skills/` & `scripts/`)** — source code lives here as the canonical public source.
+- **Curated picks (`curated/`)** — field-tested third-party Skills, tools, and capability notes. Links, install commands, and boundaries only — never copied third-party source code.
+- **Standalone productized pipelines** — multi-skill systems packaged for external adoption live in their own repositories (e.g., [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)).
 
 ## Structure
 
 ```text
-.github/
-  workflows/
-catalog/
-  macos-wechat-export-capability.md
-  personal-system-skills.md
-chenjin.brand/
-  skills/
-    chenjin-brand-xiaohongshu/
-docs/
-  repository-consolidation/
-  superpowers/
-    plans/
-    specs/
-skills/
-  agent-os-global/
-  agent-os-operation/
-  calm-mint-pencil-cover/
-  codex-closeout-archive/
-  creator-pricing/
-  daily-log/
-  open-methodology-md/
-  jike-painpoint-content/
-  universal-methodology/
-  wechat-public-account-format/
-  x-post-3x4-capture/
+awesome-tools/
+├── manifest.json          # Machine-readable index (atomic vs router, dependencies)
+├── skills/                # Self-authored public Skills (flat layout, npx skills add compatible)
+├── scripts/               # Self-authored standalone small scripts
+├── curated/
+│   ├── skills.md          # Curated third-party Agent Skills (links + install commands)
+│   ├── tools.md           # Curated third-party tools & CLIs
+│   └── notes/             # Deep capability notes (e.g. private capability boundaries)
+└── docs/                  # Repository consolidation records & design history
 ```
 
-## Current Entries
+## 1. End-to-End Workflows (Routers)
 
-| Entry | Type | Status |
+Router Skills orchestrate multiple atomic capabilities or decision gates into a repeatable end-to-end path:
+
+| Router Skill | What It Orchestrates | Depends On |
 | --- | --- | --- |
-| [Personal System Skills](catalog/personal-system-skills.md) ([中文](catalog/personal-system-skills.zh-CN.md)) | Agent skill bundle | Public-safe sanitized skill set added |
-| [chenjin.brand](chenjin.brand/README.md) ([中文](chenjin.brand/README.zh-CN.md)) | Personal brand design skills | First 3:4 Xiaohongshu card skill |
-| [jike-painpoint-content](skills/jike-painpoint-content/SKILL.md) ([中文](skills/jike-painpoint-content/SKILL.zh-CN.md)) | Agent skill | Evidence-bounded methodology drafts from solved pain points |
-| [Private WeChat Archive Capability and Post-Export Uses](catalog/macos-wechat-export-capability.md) ([中文](catalog/macos-wechat-export-capability.zh-CN.md)) | Private local capability | Capability and actual post-export uses only; implementation remains private |
+| [universal-methodology](skills/universal-methodology/SKILL.md) | Moves vague or high-stakes tasks through scoping, planning, QA, and closeout (v1.2) | — |
 
-## Skills
+> Productized multi-skill workflow maintained in its own repo: [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills).
 
-The `skills/` directory and `chenjin.brand/skills/` collection are the canonical public sources for these skill packages. A skill should not be maintained in a second standalone repository unless it has an independent release lifecycle that cannot be supported here.
+## 2. My Tools (Self-Authored Skills & Scripts)
 
-- [agent-os-global](skills/agent-os-global/SKILL.md): apply local Agent OS governance to non-trivial agent work.
-- [agent-os-operation](skills/agent-os-operation/SKILL.md): operate or audit an Agent OS governance project.
-- [calm-mint-pencil-cover](skills/calm-mint-pencil-cover/SKILL.md): generate a stable calm mint colored-pencil article cover style.
-- [codex-closeout-archive](skills/codex-closeout-archive/SKILL.md): preserve an agent conversation as a concise process asset.
-- [creator-pricing](skills/creator-pricing/SKILL.md): evaluate creator sponsorship pricing and negotiation options.
-- [daily-log](skills/daily-log/SKILL.md): create or update daily logs and basic maintenance records.
-- [open-methodology-md](skills/open-methodology-md/SKILL.md): open the latest methodology Markdown document in a local reader.
-- [jike-painpoint-content](skills/jike-painpoint-content/SKILL.md): turn solved pain points into evidence-bounded, platform-neutral methodology drafts.
-- [universal-methodology](skills/universal-methodology/SKILL.md): clarify ambiguous, high-stakes, or reusable matters before execution.
-- [wechat-public-account-format](skills/wechat-public-account-format/README.md): turn Markdown into inline-style HTML for the WeChat Official Account editor.
-- [x-post-3x4-capture](skills/x-post-3x4-capture/SKILL.md): capture native X posts as compact 3:4 portrait PNGs for Xiaohongshu.
-- [chenjin-brand-xiaohongshu](chenjin.brand/skills/chenjin-brand-xiaohongshu/SKILL.md): design original 3:4 Xiaohongshu brand cards with editable HTML/CSS and PNG output.
+All Skills use a flat `skills/<skill-name>/SKILL.md` layout so you can install any single Skill directly or link it into `~/.agents/skills/` / `~/.codex/skills/`.
 
-## Entry Template
+### Writing & Publishing
+- [jike-painpoint-content](skills/jike-painpoint-content/SKILL.md) — turn solved pain points into evidence-bounded, platform-neutral methodology drafts.
+- [wechat-public-account-format](skills/wechat-public-account-format/README.md) — convert local Markdown to inline-CSS HTML for the WeChat Official Account editor.
 
-Use this shape when adding a new tool, workflow, or capability note:
+### Visual & Brand
+- [chenjin-brand-xiaohongshu](skills/chenjin-brand-xiaohongshu/SKILL.md) — design original 3:4 portrait Xiaohongshu brand cards with editable HTML/CSS and PNG export ([README](skills/chenjin-brand-xiaohongshu/README.md)).
+- [x-post-3x4-capture](skills/x-post-3x4-capture/SKILL.md) — capture native X posts as compact 3:4 portrait PNGs for Xiaohongshu.
+- [calm-mint-pencil-cover](skills/calm-mint-pencil-cover/SKILL.md) — generate a consistent calm mint-green colored-pencil article cover style.
 
-```markdown
-# Name
+### Agent Ops & Personal System
+- [agent-os-global](skills/agent-os-global/SKILL.md) — apply local Agent OS governance protocol to non-trivial agent work.
+- [agent-os-operation](skills/agent-os-operation/SKILL.md) — operate or audit an Agent OS governance project.
+- [codex-closeout-archive](skills/codex-closeout-archive/SKILL.md) — close and archive a Codex conversation as a traceable process asset.
+- [daily-log](skills/daily-log/SKILL.md) — create or update daily logs and basic maintenance records.
+- [open-methodology-md](skills/open-methodology-md/SKILL.md) — open the latest methodology Markdown document in a local reader.
 
-## What It Is
-## Why It Is Useful
-## Best Use Cases
-## Source / Project Links
-## Boundaries And Risks
-## My Usage Status
-## Recheck Before Use
-```
+### Growth & Business
+- [creator-pricing](skills/creator-pricing/SKILL.md) — evaluate YouTube creator sponsorship pricing and negotiation posture.
 
-## Public Boundary
+### Small Scripts
+- See [scripts/README.md](scripts/README.md) for standalone utility scripts.
 
-This repository contains public, reusable material only. Private implementations, personal source data, credentials, machine-specific paths, raw exports, and private validation evidence belong in their respective private systems.
+## 3. Curated Third-Party Skills & Tools
+
+- [Curated Third-Party Skills](curated/skills.md) — upstream links, install commands, and field notes.
+- [Curated Third-Party Tools](curated/tools.md) — apps, CLIs, and workflow utilities I rely on.
+- Capability & collection notes in `curated/notes/`:
+  - [Personal System Skills Overview](curated/notes/personal-system-skills.md)
+  - [Private WeChat Archive Capability and Post-Export Uses](curated/notes/macos-wechat-export-capability.md) *(capability boundary & uses only; implementation stays private)*
+
+## Principles & Maintenance
+
+- **Public boundary:** No private data, credentials, account IDs, raw exports, or local absolute paths.
+- **Single-language default:** New Skills, scripts, and curated entries may be written in English or Chinese directly; bilingual companions (`.zh-CN.md`) are optional, not mandatory.
+- **No copied third-party code:** Third-party Skills and tools belong in `curated/` with links and install commands only.
+- **Single source of truth:** Private or project-specific routers reference atomic Skills here by name instead of copying them.
 
 ## License
 
-MIT. See the canonical [English license](LICENSE) and the [unofficial Chinese translation](LICENSE.zh-CN.md).
+MIT for self-authored content in this repository. See [LICENSE](LICENSE) ([中文参考](LICENSE.zh-CN.md)). Linked third-party projects retain their own licenses.
