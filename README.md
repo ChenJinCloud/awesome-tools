@@ -6,7 +6,7 @@ Jin Chen's public toolbox: my own reusable Agent Skills and utility scripts, plu
 
 - **My tools (`skills/` & `scripts/`)** — source code lives here as the canonical public source (27 Skills + 1 CLI script).
 - **Curated picks (`curated/`)** — field-tested third-party Skills, tools, and capability notes. Links, install commands, and boundaries only — never copied third-party source code.
-- **Standalone productized pipelines** — multi-skill systems packaged for external adoption live in their own repositories (e.g., [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)).
+- **Standalone productized harness** — composable multi-skill systems and workspace templates packaged for external adoption live in their own repositories (e.g., [content-growth-harness](https://github.com/ChenJinCloud/content-growth-harness)).
 
 ## Structure
 
@@ -34,7 +34,7 @@ Router Skills orchestrate multi-stage decisions, pipelines, or quality gates:
 | [vibe-product-craft](skills/vibe-product-craft/SKILL.md) | Vibe Coding product & UI craft workflow (HTML prototype, anti-AI-slop polish, keyboard UX, local-first) |
 | [skill-evolution](skills/skill-evolution/SKILL.md) | Evidence-driven self-iteration loop for hardening Agent Skills into deterministic rules/scripts/tests |
 
-> Productized multi-skill workflow maintained in its own repo: [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills).
+> Composable content trust & acquisition harness maintained as a standalone GitHub Template repo: [content-growth-harness](https://github.com/ChenJinCloud/content-growth-harness).
 
 ## 2. My Tools (Self-Authored Skills & Scripts)
 

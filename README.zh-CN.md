@@ -6,7 +6,7 @@
 
 - **自研工具（`skills/` 与 `scripts/`）**：源码直接放在本仓作为唯一公开权威源（当前 27 个 Skill + 1 个脚本）。
 - **严选第三方（`curated/`）**：别人写的好用 Skill、工具与能力说明。只放链接、安装命令和实测边界，**绝不复制第三方源码**。
-- **独立开源产品套装**：面向外部用户完整打包的多 Skill 系统单独维护（例如 [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)）。
+- **独立开源框架**：面向外部用户完整打包的可重组系统与模板仓单独维护（例如 [content-growth-harness](https://github.com/ChenJinCloud/content-growth-harness)）。
 
 ## 目录结构
 
@@ -34,7 +34,7 @@ awesome-tools/
 | [vibe-product-craft](skills/vibe-product-craft/SKILL.md) | Vibe Coding 产品与界面开发规范（单文件原型、UI 去 AI 味、全键盘与本地优先） |
 | [skill-evolution](skills/skill-evolution/SKILL.md) | 为任意 Skill 建立证据驱动的自迭代与确定性固化闭环 |
 
-> 已产品化的多 Skill 分发套装独立维护在：[ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)。
+> 可重组内容信任与获客工作区模板独立维护在：[content-growth-harness](https://github.com/ChenJinCloud/content-growth-harness)。
 
 ## 2. 自研工具（Skills & Scripts）
 
