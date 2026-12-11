@@ -19,6 +19,14 @@
       "summary": "Clarify ambiguous, high-stakes, or reusable matters before execution (80-point universal methodology v1.2)."
     },
     {
+      "name": "product-deep-research",
+      "kind": "router",
+      "category": "research-and-growth",
+      "path": "skills/product-deep-research/SKILL.md",
+      "depends_on": [],
+      "summary": "Run a multi-module product/company deep research pipeline (up to 8 fact-checked modules compiled into one shareable Markdown deliverable)."
+    },
+    {
       "name": "agent-os-global",
       "kind": "atomic",
       "category": "agent-ops",
@@ -105,6 +113,14 @@
       "path": "skills/creator-pricing/SKILL.md",
       "depends_on": [],
       "summary": "Evaluate YouTube creator sponsorship pricing, negotiation posture, and renewal fit."
+    },
+    {
+      "name": "video-resize-1080p",
+      "kind": "script",
+      "category": "media-utilities",
+      "path": "scripts/video-resize-1080p/video_resize.py",
+      "depends_on": [],
+      "summary": "Single-command FFmpeg CLI that scales any video to fit within 1920x1080 while preserving aspect ratio."
     }
   ]
 }

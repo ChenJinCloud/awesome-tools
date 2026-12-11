@@ -29,6 +29,7 @@ awesome-tools/
 | 总路由 Skill | 解决什么问题 | 依赖原子 |
 | --- | --- | --- |
 | [universal-methodology](skills/universal-methodology/SKILL.zh-CN.md) | 把模糊、高风险或可复用的事项推进到可执行与收口（80 分通用方法论 v1.2） | — |
+| [product-deep-research](skills/product-deep-research/SKILL.md) | 多模块产品与公司深度调研管线（最多 8 个模块汇总为单份完整报告） | — |
 
 > 已产品化的多 Skill 分发套装独立维护在：[ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills)。
 
@@ -56,7 +57,8 @@ awesome-tools/
 - [creator-pricing](skills/creator-pricing/SKILL.zh-CN.md)：评估 YouTube 创作者赞助报价与谈判方案。
 
 ### 随手小脚本
-- 独立小脚本统一见 [scripts/README.md](scripts/README.md)。
+- [video-resize-1080p](scripts/video-resize-1080p/README.md)：一条命令将视频等比缩放到 1920×1080 以内（已从原独立仓合并至此）。
+- 脚本规范见 [scripts/README.md](scripts/README.md)。
 
 ## 3. 严选第三方 Skills 与工具
 

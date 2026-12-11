@@ -29,6 +29,7 @@ Router Skills orchestrate multiple atomic capabilities or decision gates into a 
 | Router Skill | What It Orchestrates | Depends On |
 | --- | --- | --- |
 | [universal-methodology](skills/universal-methodology/SKILL.md) | Moves vague or high-stakes tasks through scoping, planning, QA, and closeout (v1.2) | — |
+| [product-deep-research](skills/product-deep-research/SKILL.md) | Multi-module product & company research pipeline (up to 8 modules compiled into one report) | — |
 
 > Productized multi-skill workflow maintained in its own repo: [ai-product-content-distribution-skills](https://github.com/ChenJinCloud/ai-product-content-distribution-skills).
 
@@ -56,7 +57,8 @@ All Skills use a flat `skills/<skill-name>/SKILL.md` layout so you can install a
 - [creator-pricing](skills/creator-pricing/SKILL.md) — evaluate YouTube creator sponsorship pricing and negotiation posture.
 
 ### Small Scripts
-- See [scripts/README.md](scripts/README.md) for standalone utility scripts.
+- [video-resize-1080p](scripts/video-resize-1080p/README.md) — resize any video to fit within 1920×1080 with one command (consolidated from standalone repo).
+- See [scripts/README.md](scripts/README.md) for conventions.
 
 ## 3. Curated Third-Party Skills & Tools
 
