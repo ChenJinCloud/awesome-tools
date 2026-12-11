@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill 自迭代治理"
+  short_description: "让所有 Skill 通过证据迭代并逐步降低对模型智能的依赖"
+  default_prompt: "使用 $skill-evolution 为目标 Skill 建立运行证据、提取可固化规则、回放验证，并在质量不下降的前提下减少模型依赖。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信读书整本书基础笔记"
+  short_description: "为微信读书整本书生成书籍信息、完整目录与视觉内容笔记"
+  default_prompt: "使用微信读书官方接口和 ego lite，为指定书籍生成书籍信息、阅读目标、完整目录和按章节整理的书内视觉特殊内容 Markdown 笔记。"

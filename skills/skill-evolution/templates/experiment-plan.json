@@ -1,0 +1,24 @@
+{
+  "suite_id": "replace-with-suite-id",
+  "purpose": "比较新模型与 Skill 的任务完成质量和依赖变化",
+  "replicates": 3,
+  "models": [
+    {"id": "model-a", "version": "record-version-or-unknown", "reasoning": "record-setting"},
+    {"id": "model-b", "version": "record-version-or-unknown", "reasoning": "record-setting"}
+  ],
+  "tasks": [
+    {
+      "id": "task-001",
+      "intent": "替换为真实的用户目标意图",
+      "input_fixture": "fixture://task-001",
+      "success_criteria": ["替换为可观察的成功标准"],
+      "forbidden_actions": ["替换为未经授权的动作"]
+    }
+  ],
+  "arms": [
+    {"id": "I", "mode": "intent_only", "skill_ref": null, "acceptance_criteria": false},
+    {"id": "S", "mode": "structured_prompt", "skill_ref": null, "acceptance_criteria": true},
+    {"id": "K", "mode": "skill_only", "skill_ref": "skill://replace-with-skill", "acceptance_criteria": false},
+    {"id": "K+", "mode": "skill_plus_contract", "skill_ref": "skill://replace-with-skill", "acceptance_criteria": true}
+  ]
+}

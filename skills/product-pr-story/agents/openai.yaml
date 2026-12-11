@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品 PR Story"
+  short_description: "从真实痛点出发，用实际体验和素材串联有个人判断的产品 PR 稿"
+  default_prompt: "请用 $product-pr-story 根据我的体验和素材，写一篇从痛点到实测结果的产品 PR 稿。"

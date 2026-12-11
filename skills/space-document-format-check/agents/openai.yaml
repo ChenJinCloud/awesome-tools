@@ -1,0 +1,6 @@
+interface:
+  display_name: "Space 文档格式检查"
+  short_description: "写入 Space 后核对段落、表格和模板，修复格式并明确显示验证状态"
+  default_prompt: "使用 $space-document-format-check 检查刚修改的 Space 文档，修复格式问题并报告保存与显示验证结果。"
+policy:
+  allow_implicit_invocation: true

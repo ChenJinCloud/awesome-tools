@@ -39,7 +39,9 @@
       "kind": "atomic",
       "category": "agent-ops",
       "path": "skills/agent-os-operation/SKILL.md",
-      "depends_on": ["agent-os-global"],
+      "depends_on": [
+        "agent-os-global"
+      ],
       "summary": "Modify or audit an Agent OS governance project."
     },
     {
@@ -121,6 +123,118 @@
       "path": "scripts/video-resize-1080p/video_resize.py",
       "depends_on": [],
       "summary": "Single-command FFmpeg CLI that scales any video to fit within 1920x1080 while preserving aspect ratio."
+    },
+    {
+      "name": "personal-ip-cover",
+      "kind": "atomic",
+      "category": "visual-and-brand",
+      "path": "skills/personal-ip-cover/SKILL.md",
+      "depends_on": [],
+      "summary": "Generate consistent high-res covers (2.35:1 / 1:1 / 3:4 / 16:9) with saved brand presets and auto color-sampled scrims."
+    },
+    {
+      "name": "vibe-product-craft",
+      "kind": "router",
+      "category": "build-and-utilities",
+      "path": "skills/vibe-product-craft/SKILL.md",
+      "depends_on": [],
+      "summary": "Vibe Coding product & UI craft standard: single-file HTML prototypes, anti-AI-slop polish, full keyboard UX, and local-first architecture."
+    },
+    {
+      "name": "onepage-pdf",
+      "kind": "atomic",
+      "category": "writing-and-publishing",
+      "path": "skills/onepage-pdf/SKILL.md",
+      "depends_on": [],
+      "summary": "Convert Markdown/text into a print-ready single-page A4 PDF via headless Chrome with automatic fit-to-one-page verification."
+    },
+    {
+      "name": "ego-lite-history-export",
+      "kind": "atomic",
+      "category": "build-and-utilities",
+      "path": "skills/ego-lite-history-export/SKILL.md",
+      "depends_on": [],
+      "summary": "Read-only export of ego lite (Chromium) browsing history across all local profiles into CSV/JSONL/Markdown."
+    },
+    {
+      "name": "local-agent-activity-review",
+      "kind": "atomic",
+      "category": "agent-ops",
+      "path": "skills/local-agent-activity-review/SKILL.md",
+      "depends_on": [],
+      "summary": "Collect a read-only machine-wide timeline of local AI agent sessions and file changes across Codex, Orbital, DSH, Cursor, Antigravity, Claude, Grok Bot, and Muse."
+    },
+    {
+      "name": "skill-evolution",
+      "kind": "router",
+      "category": "agent-ops",
+      "path": "skills/skill-evolution/SKILL.md",
+      "depends_on": [],
+      "summary": "Evidence-driven self-iteration workflow for Agent Skills: record failures and harden repeated model judgments into rules, scripts, validators, or tests."
+    },
+    {
+      "name": "plain-language-business-communication",
+      "kind": "atomic",
+      "category": "writing-and-publishing",
+      "path": "skills/plain-language-business-communication/SKILL.md",
+      "depends_on": [],
+      "summary": "Adjust wording and structure toward clear, rigorous, high-density business communication, executive updates, and decision memos."
+    },
+    {
+      "name": "product-pr-story",
+      "kind": "atomic",
+      "category": "writing-and-publishing",
+      "path": "skills/product-pr-story/SKILL.md",
+      "depends_on": [],
+      "summary": "Turn real user pain points and hands-on product tests into grounded, narrative product review / PR stories."
+    },
+    {
+      "name": "cn-article-title",
+      "kind": "atomic",
+      "category": "writing-and-publishing",
+      "path": "skills/cn-article-title/SKILL.md",
+      "depends_on": [],
+      "summary": "Generate, refine, and filter concise single-sentence Chinese titles for long-form articles without clickbait."
+    },
+    {
+      "name": "launch-impact-research",
+      "kind": "router",
+      "category": "research-and-growth",
+      "path": "skills/launch-impact-research/SKILL.md",
+      "depends_on": [],
+      "summary": "Research cross-platform launch impact, user demand, and stage KPIs with traceable coverage baselines."
+    },
+    {
+      "name": "mac-reminders-task-planner",
+      "kind": "atomic",
+      "category": "personal-ops",
+      "path": "skills/mac-reminders-task-planner/SKILL.md",
+      "depends_on": [],
+      "summary": "Parse natural-language requests into bounded, actionable task plans and write confirmed tasks to macOS Apple Reminders."
+    },
+    {
+      "name": "space-document-format-check",
+      "kind": "atomic",
+      "category": "writing-and-publishing",
+      "path": "skills/space-document-format-check/SKILL.md",
+      "depends_on": [],
+      "summary": "Audit and fix ChatGPT Space text document formatting (exposed markup, broken table cells, template artifacts)."
+    },
+    {
+      "name": "weread-book-notes",
+      "kind": "atomic",
+      "category": "research-and-growth",
+      "path": "skills/weread-book-notes/SKILL.md",
+      "depends_on": [],
+      "summary": "Generate structured base book notes from WeRead (metadata, reading goal, full TOC, and visual callouts by chapter)."
+    },
+    {
+      "name": "github-notification-check",
+      "kind": "atomic",
+      "category": "build-and-utilities",
+      "path": "skills/github-notification-check/SKILL.md",
+      "depends_on": [],
+      "summary": "Audit unread GitHub notifications and pending repo/org invitations with clear access summaries."
     }
   ]
 }

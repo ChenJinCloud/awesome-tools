@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plain-Language Business Communication"
+  short_description: "Clear, rigorous business writing without less depth"
+  default_prompt: "Use $plain-language-business-communication to adapt my response style while preserving factual accuracy, reasoning depth, and practical usefulness."

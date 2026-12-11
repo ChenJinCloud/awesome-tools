@@ -1,0 +1,4 @@
+interface:
+  display_name: "事实型中文标题"
+  short_description: "为中文自媒体长文设计简洁、具体、无过度承诺的单句标题"
+  default_prompt: "使用 $jinchen-title-design 为这篇文章生成并筛选简洁、具体、克制的中文标题。"
